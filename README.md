@@ -1,4 +1,4 @@
-<h1 align="left">Hi 👋,</h1>
+<h1 align="left">Hi 👋</h1>
 <h3 align="left">Thanks for visiting my GitHub page.</h3>
 
 <h3 align="left">Languages and Tools:</h3>
